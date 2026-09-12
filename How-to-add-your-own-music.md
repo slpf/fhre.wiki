@@ -8,4 +8,4 @@ A fairly simple process:
 
 You can also replace the default tracks with your own, without being limited to the original's length. Or simply disable them.
 
-It is also recommended to fine-tune the markers for each music track. [Here](url) you can find out how to do it.
+It is also recommended to fine-tune the markers for each music track. [Here](https://github.com/slpf/fhre/wiki/How-to-tune-track-markers) you can find out how to do it.
