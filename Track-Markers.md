@@ -1,5 +1,4 @@
-
-## Track markers
+## General
 Forza Horizon 4, 5, and 6 use timing markers that tell the game which parts of a song should play in different situations.
 
 These markers control things such as:
