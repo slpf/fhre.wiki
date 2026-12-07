@@ -34,16 +34,19 @@
 
 Locked markers are displayed in a reddish color and cannot be moved or edited until unlocked.
 
+## Buttons
+
+- **Play current loop** plays the selected region on repeat.
+- The loop preview buttons next to `TrackLoopStart` and `PostRaceLoopStart` repeat the corresponding loop.
+
 ## Marker value formats
 
-Marker fields accept several formats.
+Marker fields accept three numeric formats.
 
-Examples: 
-`50%` - 50% of the track duration.
-`2.5` - 2.5 seconds from the beginning.
-`44100s` - 44100 samples from the beginning.
+- `50%` sets the marker halfway through the track.
+- `2.5` sets the marker 2.5 seconds from the beginning.
+- `44100s` sets the marker 44100 samples from the beginning.
 
-Negative values count backward from the end of the track.
+Negative values count backward from the end of the track. For example, `-2000s` places the marker 2000 samples before the end.
 
-For example:
-`-2000s` - places the marker 2000 samples before the end.
+Clear a field to turn its marker off. The empty field displays **off**, and the marker value is stored as `-1` in the XML. Typing `-1` in the field places the marker one second before the end of the track.
