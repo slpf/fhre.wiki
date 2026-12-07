@@ -28,46 +28,37 @@ FHRE includes a built-in marker editor for this purpose.
 
 | Marker | Description | Default |
 |---|---|---:|
-| `DJStart` | Point where the DJ begins talking over the ending while the music fades. Usually best around 3–5 seconds before the end. | `100% - 5 sec` |
-| `DJDrop` | Point where the opening DJ speech ends and the music comes to the front. Usually placed after the intro or on an early drop. | `0 sec` |
+| `DJStart` | Point where the DJ begins talking over the ending while the music fades. Usually best around 3 to 5 seconds before the end. | `100% - 5 sec` |
+| `DJDrop` | Point where the opening DJ speech ends and the music comes to the front. Usually placed after the intro or on an early drop, within the first 30 seconds. | `5 sec` |
 | `DJSegment` | DJ insert played over the middle of the track. A calmer section usually works best. | `60%` |
 
 ### Race markers
 
 | Marker | Description | Default |
 |---|---|---:|
-| `TrackDrop` | Point played immediately after the race countdown. | `0 sec` |
-| `TrackLoopStart` | Beginning of the section that loops during a race. | `0 sec` |
-| `TrackLoopEnd` | End of the section that loops during a race. | `100%` |
+| `TrackDrop` | Where playback starts after the race countdown. Best placed at the start of the track's main section, just after the intro. | `0 sec` |
+| `TrackLoopStart` | Where playback resumes each time the race loop repeats. | `off` |
+| `TrackLoopEnd` | Where the race loop ends. | `off` |
 
-During an event, the game plays:
-
-`TrackDrop → TrackLoopEnd`
-
-and then repeatedly loops:
-
-`TrackLoopStart → TrackLoopEnd`
+If the race loop is enabled, playback starts at `TrackDrop` and continues to `TrackLoopEnd`, then jumps back to `TrackLoopStart`.
 
 ### Post-race markers
 
 | Marker | Description | Default |
 |---|---|---:|
-| `PostDrop` | Point triggered when crossing the finish line. Usually best on a final drop or musical high point. | `70%` |
-| `PostRaceLoopStart` | Beginning of the results-screen loop. | `70%` |
-| `PostRaceLoopEnd` | End of the results-screen loop. | `90%` |
+| `PostDrop` | Where playback jumps when you cross the finish line. Usually best on a final drop or musical high point. | `70%` |
+| `PostRaceLoopStart` | Where playback resumes each time the post-race loop repeats. | `off` |
+| `PostRaceLoopEnd` | Where the post-race loop ends. | `off` |
 
-After finishing a race, the game plays:
+If the post-race loop is enabled, playback starts at `PostDrop` and continues to `PostRaceLoopEnd`, then jumps back to `PostRaceLoopStart`.
 
-`PostDrop → PostRaceLoopEnd`
+Use [Loop Search](https://github.com/slpf/fhre/wiki/Loop-Search) to find sections that could loop smoothly.
 
-and then repeatedly loops:
+## Disabling race and post-race loops
 
-`PostRaceLoopStart → PostRaceLoopEnd`
+To turn off both loops, clear `TrackLoopStart`, `TrackLoopEnd`, `PostRaceLoopStart`, and `PostRaceLoopEnd` in the Marker Editor. Keep `TrackDrop` and `PostDrop` set to the points you want to hear at the start and finish of the race. With both loops off, the radio can move on to the next track when the current one ends during a race.
 
 ## Important marker rules
 
-- All markers must remain inside the `TrackStart` / `End` boundaries.
-- `PostDrop` must not exceed `PostRaceLoopEnd`.
-- `TrackDrop` must not exceed `TrackLoopEnd`.
-- `TrackDrop`, `TrackLoopStart`, `TrackLoopEnd`, `PostDrop`, `PostRaceLoopStart`, and `PostRaceLoopEnd` are best tuned manually for each track.
-- `TrackStart` and `End` may also be usable for trimming a track, but all other markers must remain inside those boundaries.
+- Keep all active timing markers within the `TrackStart` and `End` boundaries. Use those two markers to trim silence if needed.
+- If the race loop is enabled, `TrackDrop` must be before `TrackLoopEnd`. If the post-race loop is enabled, `PostDrop` must be before `PostRaceLoopEnd`.
