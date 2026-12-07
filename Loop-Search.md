@@ -1,10 +1,6 @@
 ## General
 
-FHRE includes **Loop Search**, an audio-analysis assistant that tries to locate sections of a track that may work well as seamless loops.
-
-Loop Search does not modify the audio or automatically accept a result.
-
-Instead, it analyzes the song and returns a ranked list of possible loop locations. You can preview the candidates and decide which one sounds best.
+Loop Search is a Marker Editor feature that analyzes a track and suggests sections that could loop smoothly. Use **Suggest seamless loops** next to `TrackLoopStart` or `PostRaceLoopStart` to see a ranked list of candidates. Preview the suggestions and apply the one that sounds best.
 
 ## How Loop Search works
 
@@ -36,7 +32,7 @@ Loop Search uses automatic parameter tuning by default.
 
 It analyzes song-level characteristics and derives suitable internal thresholds automatically.
 
-This allows very different types of music—such as electronic music and acoustic tracks—to use different analysis settings without requiring manual configuration.
+This gives electronic music and acoustic tracks different analysis settings automatically.
 
 For unusual tracks, the individual parameters can also be adjusted manually.
 
