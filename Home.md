@@ -1,6 +1,6 @@
 Welcome to the documentation for **Forza Horizon Radio Extender (FHRE)**.
 
-FHRE is a Windows tool that lets you add your own music to the built-in radio stations of **Forza Horizon 4, 5, and 6**.
+FHRE is a Windows tool for adding your own music to Forza Horizon radio stations. It supports Forza Horizon 2 (Xbox One), Forza Horizon 3 (Xbox One and UWP), and Forza Horizon 4, 5, and 6.
 
 Custom tracks can be added alongside the original soundtrack. Existing tracks can also be replaced without being limited to their original duration, or disabled entirely.
 
