@@ -1,8 +1,8 @@
 # FAQ
 
-## Can I add my own music to Forza Horizon 4, 5, and 6?
+## Which Forza Horizon games does FHRE support?
 
-Yes. FHRE supports adding custom tracks to radio stations in **Forza Horizon 4, Forza Horizon 5, and Forza Horizon 6**.
+FHRE supports adding custom tracks to radio stations in Forza Horizon 2 (Xbox One), Forza Horizon 3 (Xbox One and UWP), and Forza Horizon 4, 5, and 6.
 
 ## Can I replace or disable the original tracks?
 
@@ -38,8 +38,6 @@ FHRE modifies the game's audio banks and does not inject code into the game proc
 
 Use the tool at your own risk.
 
-## Can I disable the looping music during races?
+## Can I turn off race and post-race loops?
 
-Unfortunately, no.
-
-The looping behavior is part of how Forza Horizon handles music during events. FHRE allows you to adjust the loop markers, but the looping system itself cannot be disabled.
+Yes. In the Marker Editor, clear `TrackLoopStart`, `TrackLoopEnd`, `PostRaceLoopStart`, and `PostRaceLoopEnd`. With both loops off, the radio can move on to the next track when the current one ends during a race. This behavior has been tested in Forza Horizon 4, 5, and 6. See [Track Markers](https://github.com/slpf/fhre/wiki/Track-Markers) for details.
